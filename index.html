@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى أميرتي زهراء</title>
+    <style>
+        :root { --pink: #ff4d6d; --soft: #fff0f3; --dark: #590d22; }
+        body { background-color: var(--soft); font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        #login-page, #main-site { background: white; padding: 30px; border-radius: 30px; box-shadow: 0 15px 35px rgba(0,0,0,0.1); width: 95%; max-width: 650px; text-align: center; margin: 20px; border: 2px solid #ffb3c1; }
+        .hearts-animation { font-size: 50px; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0%, 100% {transform: scale(1);} 50% {transform: scale(1.15);} }
+        input { padding: 15px; border: 2px solid var(--pink); border-radius: 15px; width: 80%; text-align: center; font-size: 18px; outline: none; margin-bottom: 10px; }
+        button { padding: 12px 25px; background: var(--pink); color: white; border: none; border-radius: 12px; cursor: pointer; font-weight: bold; transition: 0.3s; font-size: 16px; }
+        button:hover { background: var(--dark); }
+        #main-site { display: none; }
+        .nav-tabs { display: flex; gap: 10px; margin-bottom: 20px; }
+        .nav-tabs button { flex: 1; background: #ffe5ec; color: var(--pink); border: 1px solid var(--pink); }
+        .nav-tabs button.active-btn { background: var(--pink); color: white; }
+        .content-section { display: none; text-align: right; line-height: 1.8; color: var(--dark); font-size: 1.1rem; }
+        .active { display: block; animation: fadeIn 0.8s ease; }
+        @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+        .counter-box { background: linear-gradient(45deg, var(--pink), #ff758f); color: white; padding: 20px; border-radius: 20px; margin: 20px 0; }
+        #timer { font-size: 1.1rem; font-weight: bold; line-height: 1.6; }
+        .photo-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 25px; }
+        .photo-gallery img { width: 100%; border-radius: 15px; border: 3px solid #ffb3c1; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .full-width { grid-column: span 2; }
+        audio { width: 100%; margin: 15px 0; border-radius: 50px; }
+        .extra-love { background: #fff0f3; padding: 15px; border-radius: 15px; border-right: 5px solid var(--pink); margin: 20px 0; font-weight: bold; }
+        .special-date { background: #ffe5ec; color: var(--dark); padding: 15px; border-radius: 15px; margin: 20px 0; text-align: center; border: 1px dashed var(--pink); }
+    </style>
+</head>
+<body>
+
+    <div id="login-page">
+        <div class="hearts-animation">💖💍🥰</div>
+        <h2 style="color: var(--pink);">أدخلي الباسورد يا زهراء</h2>
+        <input type="text" id="passInput" placeholder="17/3/2008">
+        <br>
+        <button onclick="checkPass()">افتحي قلبي 🔓</button>
+    </div>
+
+    <div id="main-site">
+        <div class="nav-tabs">
+            <button id="b1" class="active-btn" onclick="showPage('page1', 'b1')">رسالتي ليكي</button>
+            <button id="b2" onclick="showPage('page2', 'b2')">صورنا وأغنيتنا</button>
+        </div>
+
+        <div id="page1" class="content-section active">
+            <p>
+            بنوتي الحلوة اللي ماليه عليا حياتي🫂🥹💗 انا عايزك تعرفي ان وجودك جنبي هو المعنى الحقيقي للسعادة 💗🥹🫂 انا عمري ما كنت اتخيل اني في يوم الاقي حد يفهمني بالشكل ده 💗🥹🫂 حد يحس بيا من غير ما اتكلم وحد يقدر يغير يومي من مجرد كلمة بسيطة منك💗🥹🫂 كل يوم بشوف فيكي صورة ليا مختلفة بتخليني احب نفسي واحب🥹🫂💗 حياتي لانك معايا انتي مش بس بنت في حياتي انتي اخت وصاحبة🥹💗🫂 وروح وقلب انتي كل حاجة انا كنت بدور عليها وملاقتهاش غير معاكي💗💗 انا بحس معاكي ان الدنيا اسهل وبحس ان مفيش مشكلة تقدر توقف💗🥹💍🫂 قدامي طول ما انتي جنبي بحس اني اقوى مليون مرة لانك دايمًا💗🥹🫂 بتديني الدافع وبترجعيلي طاقتي من جديد انتي اللي بتخليني ابص💗🫂 لقدام وافتكر اني لسه قادر اعمل حاجات كتير في حياتي💗🥹🫂 انتي معايا بتغيري مفهوم كل حاجة حتى ابسط التفاصيل معاكي ليها💗🥹🫂 طعم مختلف الضحكة ليها طعم الهزار ليه طعم حتى السكوت جنبك💗🥹🫂 بيكون اجمل لحظة لاني بحس فيه براحة مش لاقيها في الدنيا كلها💗🥹🫂
+            </p>
+            <div class="counter-box">
+                <div style="margin-bottom: 10px; font-size: 1.3rem;">عداد الحب الرقمي ⏳</div>
+                <div id="timer">جاري حساب أجمل أيامنا...</div>
+                <div style="font-size: 0.9rem; margin-top: 5px;">بدايتنا: 4/9/2025 | 8:52 مساءً</div>
+            </div>
+        </div>
+
+        <div id="page2" class="content-section">
+            <div class="extra-love">
+                عايز اقولك حاجه يا ماما💗 انك احلي حاجه حصلت ف حياتي💗🥹🫂 . و بتمنى من ربنا يجمعنا💗🫂 طول العمر ف بيت واحد ويقدرني💗🥹 واخليكي فرحانه ع طووول 💗🥹🫂 وبجدا كفايه اوي انك بتستحمليني في كل وقت .🥹🫂 بجد عاوزك تعرفي بس انك حته منى مقدرش استغنى عنك🥹🫂💗 يومى مش بيكمل غير بيكي وربنا بعشق حبك ليا و💗🥹🫂 خوفك عليا ومكمل معاكي عشان عارف انك هتكوني معايا ف💗🥹 الوحشه قبل الحلوه و بفرح جداً لما بتكوني مبسووطه ربنا💗🥹🫂 يحقق حلمي يااارب عشان يحقق حلمك انتي كمان ونبق ف بيت💗🥹🤲 عارفه انتي النعمة اللى بدعى ربنا ليل و نهار انها 🤲🥹💗🫂 متروحش منى حصلت ف حياتي و بتمنى من ربنا يجمعنا🤲🥹💗 طول العمر ف بيت واحد انا هكون جمبك🫂🥹💗 ومش هسيبك ابداً💗🫂 هفضل وجودك ف حياتي مطمنى💗🫂 افرحك طول ما انا عايش و مش هسمح لاى حاجه تزعلك💗🥹🫂 ابدأ انتي احلى حاجه وانا اسف بجد ع اي حاجه عملتها💗🥹🫂 زعلتك و بتمنى انك تنسی ای حاجه زعلتگ منی . انتي والله💗🥹🫂 الوحيدة اللى بتفرحنى وانتي عارفه كده .. ربنا يخليكي ليا💗🥹🤲 و میحرمنيش منك ابداً ياارب🤲🥹💗 ايوا انا بحبكك يا احلى حاجه ف حياتي💗🥹🫂 اطیب انسانه شوفتها في حياتي💗🫂🥹 انتي اطيب حد انا شوفته💗🥹 .. انت اختي و صاحبتي و حببتي و امي و كل حاجه ليا 💗🥹🫂 انا لو لفيت الدنيا كلها مش هلاقي حد زيك ف حياتي💗🥹🫂 ربنا يخليكي ليا يروحقلبي ي احن واحده 💗🥹🤲🫂 زيك اصلا بجد ناا بحبكك اووي ومقدرش استغني عنك مهما كان 💗🥹🫂💍كل سنه وانتي معايا ي ماما 💗🥹🫂 وده اول فلانتين مع بعض وانشاء الله مع بعض طول العمر 💗🥹🫂
+            </div>
+
+            <div class="special-date">
+                ده كان احلي يوم ف حياتي ده اول يوم اتقابلنا فيه وكان احلي يوم ف حياتي كلها 27/12/2025💗🥹🫂🫂🫂
+            </div>
+            
+            <h3 style="text-align: center; color: var(--pink);">أغنيتنا المفضلة 🎵</h3>
+            <audio controls>
+                <source src="956e0de154a9e800e52ad3271bb61ea4.mp3" type="audio/mpeg">
+            </audio>
+
+            <div class="photo-gallery">
+                <img src="Snapchat-657754076.jpg">
+                <img src="Snapchat-954134876.jpg">
+                <img src="Snapchat-1155873980.jpg">
+                <img src="IMG_٢٠٢٥١٢٢٧_١٤٣٤٠٩٥٦٠_AE.jpg">
+                <img src="Snapchat-1015497664.jpg" class="full-width">
+                <img src="Snapchat-914740581.jpg" class="full-width">
+            </div>
+            
+            <p style="text-align: center; font-weight: bold; color: var(--pink); margin-top: 20px;">
+                بحبك يا ماما يا أحلى هدية وعوض ربنا ادهالي 💗🫂
+            </p>
+        </div>
+    </div>
+
+    <script>
+        function checkPass() {
+            if(document.getElementById('passInput').value === "17/3/2008") {
+                document.getElementById('login-page').style.display = 'none';
+                document.getElementById('main-site').style.display = 'block';
+            } else { alert("الباسورد خطأ يا روحي جربي تاني 💖"); }
+        }
+
+        function showPage(pageId, btnId) {
+            document.querySelectorAll('.content-section').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('.nav-tabs button').forEach(b => b.classList.remove('active-btn'));
+            document.getElementById(pageId).classList.add('active');
+            document.getElementById(btnId).classList.add('active-btn');
+        }
+
+        const startDate = new Date("September 4, 2025 20:52:00").getTime();
+
+        function updateCounter() {
+            const now = new Date().getTime();
+            const diff = now - startDate;
+
+            if (diff < 0) {
+                document.getElementById("timer").innerHTML = "في انتظار موعدنا الجميل...";
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            const months = (days / 30.44).toFixed(1);
+
+            document.getElementById("timer").innerHTML = 
+                "بقالنا مع بعض: <br>" + 
+                months + " شهر تقريباً <br>" +
+                days + " يوم و " + hours + " ساعة <br>" + 
+                minutes + " دقيقة و " + seconds + " ثانية ❤️";
+        }
+        setInterval(updateCounter, 1000);
+        updateCounter();
+    </script>
+</body>
+</html>
